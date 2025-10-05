@@ -1,8 +1,8 @@
-<img width="940" height="1345" alt="image" src="https://github.com/user-attachments/assets/b7da30e5-d30a-45c3-89af-8ba8d45f4263" /> 1.	Objective 
+1.	Objective 
 The objective of this experiment is to develop a Student Registration Website that allows users to register student information, store it securely in a database using JDBC, and display registered student details dynamically. 
 This project aims to demonstrate frontend-backend integration using modern JavaScript (React) for the user interface and Java + JDBC + MySQL for backend data management. 
 It also familiarizes students with building interactive, database-connected web applications that ensure efficiency, security, and scalability. 
-  
+
 2.	Problem Statement / Task Description 
 To create a Student Registration Portal that provides: 
 1.	A user-friendly interface for registering new students. 
@@ -60,7 +60,9 @@ export function RegistrationForm() {   const [formData, setFormData] = useState(
     } 
   } 
 } 
- 
+Output:
+<img width="940" height="1345" alt="image" src="https://github.com/user-attachments/assets/940760b7-d3de-41cb-9104-a848a24fa521" />
+
  
 Conclusion 
 From this experiment, I learned: 
